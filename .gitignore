@@ -1,0 +1,30 @@
+# Secrets and credentials: never commit these
+.env
+.env.*
+.streamlit/secrets.toml
+secrets.toml
+*.key
+*.pem
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large or private data: keep out of the public repo
+data/raw/
+data/private/
+*.zip

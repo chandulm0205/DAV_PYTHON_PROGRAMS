@@ -1,0 +1,11 @@
+FLYPREDICT HTML/CSS/JS DASHBOARD
+
+1. Open this FlyPredict folder in File Explorer.
+2. Double-click START_DASHBOARD.bat.
+3. Wait for the terminal to show that Flask is running on http://127.0.0.1:5000
+4. Open http://127.0.0.1:5000 in Chrome or Edge.
+
+This does NOT activate a virtual environment and does NOT run a PowerShell script.
+The first launch installs the Python packages. Keep the terminal window open while using the dashboard.
+
+If Windows asks whether to allow Python through the firewall, choose Private networks only (or Cancel if it is not needed).
